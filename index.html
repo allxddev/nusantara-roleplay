@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <meta name="description" content="Semua link penting NUSANTARA ROLEPLAY dalam satu tempat.">
+  <title>NUSANTARA ROLEPLAY — links</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      --text: #f7f5ff;
+      --muted: #aaa7bb;
+      --line: rgba(255, 255, 255, .13);
+      --glass: rgba(255, 255, 255, .075);
+      --purple: #a78bfa;
+      --pink: #f0abfc;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 48px 20px;
+      display: grid;
+      place-items: center;
+      overflow-x: hidden;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 12% 18%, rgba(114, 75, 201, .2), transparent 34%),
+        radial-gradient(ellipse at 88% 78%, rgba(202, 89, 180, .14), transparent 32%),
+        #090a12;
+    }
+
+    body::before {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      content: "";
+      opacity: .16;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .glow {
+      position: fixed;
+      width: 360px;
+      height: 360px;
+      z-index: -1;
+      border-radius: 50%;
+      background: rgba(142, 106, 255, .11);
+      filter: blur(100px);
+      pointer-events: none;
+    }
+
+    .glow-one { top: -190px; left: 22%; }
+    .glow-two { right: -210px; bottom: -180px; background: rgba(230, 112, 220, .1); }
+
+    .page { width: min(100%, 430px); }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+      padding: 34px 26px 24px;
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      background: linear-gradient(145deg, rgba(255,255,255,.105), rgba(255,255,255,.035) 48%, rgba(255,255,255,.055));
+      box-shadow: 0 28px 90px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.13);
+      -webkit-backdrop-filter: blur(24px);
+      backdrop-filter: blur(24px);
+    }
+
+    .card::before {
+      position: absolute;
+      top: 0;
+      left: 12%;
+      width: 76%;
+      height: 1px;
+      content: "";
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent);
+    }
+
+    .topline {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      margin-bottom: 30px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .status { display: inline-flex; align-items: center; gap: 8px; }
+    .status::before {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      content: "";
+      background: #8df0bc;
+      box-shadow: 0 0 12px rgba(141,240,188,.75);
+    }
+
+    .avatar-wrap { position: relative; width: 100px; margin: 0 auto 18px; }
+    .avatar {
+      display: grid;
+      width: 100px;
+      height: 100px;
+      overflow: hidden;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,.48);
+      border-radius: 32px;
+      background: #050408;
+      box-shadow: 0 12px 38px rgba(149,103,247,.35), inset 0 1px 0 rgba(255,255,255,.35);
+    }
+    .avatar img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .sparkle {
+      position: absolute;
+      right: -7px;
+      bottom: 5px;
+      display: grid;
+      width: 27px;
+      height: 27px;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 50%;
+      background: rgba(25,22,39,.8);
+      color: #d3bcff;
+      font-size: 13px;
+      box-shadow: 0 5px 15px rgba(0,0,0,.25);
+    }
+
+    h1 { margin: 0 0 14px; text-align: center; font-size: 27px; letter-spacing: -.045em; }
+    .bio { max-width: 290px; margin: 0 auto 22px; color: var(--muted); text-align: center; font-size: 14px; line-height: 1.65; }
+
+    .socials { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; }
+    .social {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 13px;
+      background: rgba(255,255,255,.045);
+      color: #ded9ec;
+      transition: transform .2s ease, border-color .2s ease, background .2s ease;
+    }
+    .social:hover { transform: translateY(-3px); border-color: rgba(196,169,255,.48); background: rgba(167,139,250,.13); }
+    .social svg { width: 17px; height: 17px; fill: currentColor; }
+
+    .links { display: grid; gap: 18px; }
+    .link-group { display: grid; gap: 10px; }
+    .group-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 4px;
+      color: #bdb6d6;
+      font-size: 11px;
+      font-weight: 650;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .group-label::after {
+      flex: 1;
+      height: 1px;
+      content: "";
+      background: linear-gradient(90deg, rgba(255,255,255,.16), transparent);
+    }
+    .link {
+      position: relative;
+      display: flex;
+      min-height: 62px;
+      align-items: center;
+      gap: 13px;
+      padding: 10px 15px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 17px;
+      background: linear-gradient(100deg, rgba(255,255,255,.105), rgba(255,255,255,.045));
+      color: var(--text);
+      text-decoration: none;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 8px 18px rgba(0,0,0,.12);
+      transition: transform .2s ease, border-color .2s ease, background .2s ease, box-shadow .2s ease;
+    }
+    .link::after {
+      position: absolute;
+      top: 0;
+      left: -110%;
+      width: 70%;
+      height: 100%;
+      content: "";
+      transform: skewX(-22deg);
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.08), transparent);
+      transition: left .5s ease;
+    }
+    .link:hover {
+      transform: translateY(-2px);
+      border-color: rgba(196,169,255,.42);
+      background: linear-gradient(100deg, rgba(167,139,250,.17), rgba(255,255,255,.07));
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 12px 24px rgba(0,0,0,.2);
+    }
+    .link:hover::after { left: 140%; }
+    .link-icon {
+      display: grid;
+      width: 44px;
+      height: 44px;
+      flex: 0 0 auto;
+      overflow: hidden;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 13px;
+      background: rgba(255,255,255,.08);
+      box-shadow: 0 4px 12px rgba(0,0,0,.22);
+    }
+    .link-icon img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .link-copy { min-width: 0; }
+    .link-title { display: block; font-size: 13px; font-weight: 650; }
+    .link-subtitle { display: block; margin-top: 3px; color: var(--muted); font-size: 11px; }
+    .arrow { margin-left: auto; color: #9e98af; font-size: 18px; transition: transform .2s ease; }
+    .link:hover .arrow { transform: translateX(3px); color: #d6c6ff; }
+
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 23px;
+      color: #777386;
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .footer-mark { color: #c0aaff; font-size: 13px; }
+
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 22px;
+      left: 20px;
+      width: fit-content;
+      max-width: calc(100% - 40px);
+      margin: auto;
+      padding: 11px 16px;
+      transform: translateY(15px);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(25,23,36,.92);
+      color: var(--text);
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s ease, transform .2s ease;
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+    }
+    .toast.visible { transform: translateY(0); opacity: 1; }
+
+    @media (max-width: 480px) {
+      body { padding: 22px 14px; }
+      .card { padding: 27px 19px 22px; border-radius: 26px; }
+      .topline { margin-bottom: 25px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+  <main class="page">
+    <section class="card" aria-labelledby="profile-name">
+      <div class="topline">
+        <span class="status">available</span>
+      </div>
+
+      <div class="avatar-wrap" aria-hidden="true">
+        <div class="avatar"><img src="assets/logo-nr.png" alt="NUSANTARA ROLEPLAY"></div>
+        <span class="sparkle">✦</span>
+      </div>
+
+      <h1 id="profile-name">NUSANTARA ROLEPLAY</h1>
+      <p class="bio">Komunitas GTA Online Roleplay Indonesia. Unduh semua pack resmi &amp; gabung Discord di bawah ini.</p>
+
+      <nav class="socials" aria-label="Media sosial">
+        <a class="social" href="https://discord.gg/yVWDtGyxQ" aria-label="Discord" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.7 1.4a18.2 18.2 0 0 0-5.4 0L8.6 3a19.8 19.8 0 0 0-4.9 1.4C.6 9-.2 13.5.2 18a19.9 19.9 0 0 0 6 3l1.3-2.1a12.8 12.8 0 0 1-2-.9l.5-.4a14.1 14.1 0 0 0 12 0l.5.4a12.8 12.8 0 0 1-2 .9L17.8 21a19.9 19.9 0 0 0 6-3c.5-5.2-.8-9.6-3.5-13.6ZM8.2 15.2c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Zm7.6 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Z"/></svg>
+        </a>
+      </nav>
+
+      <nav class="links" aria-label="Link penting">
+        <div class="link-group">
+          <div class="group-label">Komunitas</div>
+          <a class="link" href="https://discord.gg/yVWDtGyxQ" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/discord.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">Discord Server</span><span class="link-subtitle">Gabung komunitas &amp; info server</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="link-group">
+          <div class="group-label">iOS Setup &amp; Data</div>
+          <a class="link" href="https://www.transfernow.net/dl/20261130POqrwq1t" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/ios-app.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">Aplikasi GTA V (iOS)</span><span class="link-subtitle">Unduh aplikasi GTA V versi iOS</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://vik1ngf1le.online/f/BEJclLxqiM" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/ios-data.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">Base Game Files (iOS)</span><span class="link-subtitle">Data utama GTA V untuk iOS · Link 1</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="link-group">
+          <div class="group-label">Android Version Only</div>
+          <a class="link" href="https://hubcloud.mov/drive/tdk356gb5xj9c01" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/android-data.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">DATA (Android)</span><span class="link-subtitle">Data game GTA V versi Android</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.mediafire.com/file/jh1whq41d0trha3/game_android_final.apk/file" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/android-apk.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">APK (Android)</span><span class="link-subtitle">game_android_final.apk</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.mediafire.com/file/fzc30quqhqagok7/gta.zip/file?action=check&amp;fbclid=IwVERDUAV4IXVleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_AIZxlUGutZqSQGez40vdyP5FzA3vjbAzWUxd1HanOJ6DAFIG5bQvKI3XlV_aem_zbOLiBtlaKfTFM3aGrhUjA" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/android-dlc.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">DLC (Android)</span><span class="link-subtitle">gta.zip · Paket DLC Android</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="link-group">
+          <div class="group-label">DLC Packs</div>
+          <a class="link" href="https://www.transfernow.net/dl/20261128tCcX3bWe" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/dlc-1.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">DLC Pack 1 (Dec 2014 – Oct 2016)</span><span class="link-subtitle">15 updates · 133 vehicles · 21 weapons</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.transfernow.net/dl/20261128Y4b7v7lO" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/dlc-2.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">DLC Pack 2 (Dec 2016 – Sep 2018)</span><span class="link-subtitle">8 updates · 126 vehicles · 14 weapons</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.transfernow.net/dl/20261128YT1RxBM4" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/dlc-3.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">DLC Pack 3 (Dec 2018 – Aug 2020)</span><span class="link-subtitle">4 updates · 103 vehicles · 6 weapons</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.transfernow.net/dl/202611288Z1QIr2c" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/dlc-4.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">DLC Pack 4 (Dec 2020 – Jul 2022)</span><span class="link-subtitle">4 updates · 74 vehicles · 8 weapons</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="link-group">
+          <div class="group-label">Interior &amp; Content Packs</div>
+          <a class="link" href="https://www.transfernow.net/dl/20261128ujymeoXs" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/interior-1.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">GTA Online Interior Pack 1</span><span class="link-subtitle">Main GTA Online interiors</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.transfernow.net/dl/202611281ogizTGN" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/interior-2.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">GTA Online Interior Pack 2</span><span class="link-subtitle">Remaining GTA Online interiors</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.transfernow.net/dl/20261128NCmq0p7j" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/content-1.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">GTA Online Content Pack 1</span><span class="link-subtitle">Content to make scripts work</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.transfernow.net/dl/20261128aaUIXsaK" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/content-2.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">GTA Online Content Pack 2</span><span class="link-subtitle">Content to make Online work</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="link-group">
+          <div class="group-label">Mods &amp; Add-ons</div>
+          <a class="link" href="https://www.mediafire.com/file/2cemifz5m71ulrt/speedometer.zip/file?dkey=igs69z2xyja&amp;r=442" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/speedometer.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">Speedometer</span><span class="link-subtitle">speedometer.zip · Mod speedometer</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.transfernow.net/dl/20261129GVERL4TF" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/scripthookv.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">ScriptHookV Pack</span><span class="link-subtitle">ScriptHookV · MetalShade · FuelScript · Menyoo</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.mediafire.com/file/mhherycdhpeel1x/launcher_id.json/file" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/launcher-id.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">Bahasa Indo Launcher</span><span class="link-subtitle">launcher_id.json · Paket bahasa Indonesia</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.mediafire.com/file/ti24mr14s6ynbip/SGTA50015/file" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/save-tamat.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">Data Tamat</span><span class="link-subtitle">SGTA50015 · Save game 80% tamat</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.mediafire.com/file/3v6eu5pwzuxxqtt/a73925-Realistic+Street+Map+2.zip/file" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/map-realistis.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">Map Realistis</span><span class="link-subtitle">a73925-Realistic Street Map 2.zip · Mod map realistis</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://www.mediafire.com/file/ov5u2yiwix0majf/vespa_tptgame.rar/file" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true"><img src="assets/vesmet.svg" alt=""></span>
+            <span class="link-copy"><span class="link-title">Vesmet</span><span class="link-subtitle">vespa_tptgame.rar · Mod Vespa</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="footer"><span class="footer-mark">✦</span> Copyright by AllDep</div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
