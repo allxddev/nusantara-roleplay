@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1538"/>
+      <stop offset="55%" stop-color="#3b1d5e"/>
+      <stop offset="100%" stop-color="#6d285f"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="62%" r="42%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity=".95"/>
+      <stop offset="55%" stop-color="#f472b6" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e9d5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="56" fill="url(#bg)"/>
+  <circle cx="120" cy="138" r="88" fill="url(#sun)"/>
+  <!-- Skyline silhouette -->
+  <path d="M16 175h22v-36h14v-22h16v42h12v-54h18v32h14v-44h20v48h14v-30h16v40h18v-28h14v52h28v42H16Z" fill="#120d22" fill-opacity=".86"/>
+  <!-- Palm tree silhouette -->
+  <path d="M52 178q6-34 14-58c-9-4-18-2-25 4 7-8 16-11 26-8-6-9-15-13-25-12 10-4 20-1 28 7 1-11 7-19 16-24-7 7-11 16-10 26 9-6 19-7 28-2-10-1-19 3-26 10 9 1 17 6 22 14-8-6-17-9-27-7-5 21-9 38-12 50Z" fill="#0d0919"/>
+  <!-- Glass gloss top -->
+  <path d="M22 52C22 28 38 16 62 16h116c24 0 40 12 40 36 0 18-48 34-98 34S22 70 22 52Z" fill="#fff" fill-opacity=".08"/>
+  <!-- NR Monogram -->
+  <text x="120" y="128" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="900" font-size="74" letter-spacing="-3" fill="url(#txt)" stroke="#120d22" stroke-width="4" paint-order="stroke">NR</text>
+  <!-- GTA RP Pill -->
+  <rect x="64" y="144" width="112" height="30" rx="15" fill="#120d22" fill-opacity=".82" stroke="#a78bfa" stroke-opacity=".6" stroke-width="2"/>
+  <text x="120" y="164" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="800" font-size="14" letter-spacing="2.2" fill="#fde047">GTA V RP</text>
+  <rect x="2" y="2" width="236" height="236" rx="54" fill="none" stroke="url(#rim)" stroke-width="3"/>
+</svg>
